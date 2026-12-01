@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" fill="none">
+  <rect width="900" height="640" fill="#071B3D"/>
+  <rect x="28" y="28" width="844" height="584" rx="20" stroke="#08BFEF" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="8 8"/>
+  <g transform="translate(450 265)" stroke="#08BFEF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-70" y="-55" width="140" height="110" rx="10" fill="#075BCE" fill-opacity="0.16"/>
+    <line x1="-50" y1="-15" x2="50" y2="-15"/>
+    <rect x="-14" y="-28" width="28" height="24" rx="4" fill="#08BFEF" fill-opacity="0.25"/>
+    <line x1="0" y1="-4" x2="0" y2="12"/>
+    <rect x="-32" y="22" width="64" height="16" rx="3" fill="#08BFEF" fill-opacity="0.2"/>
+  </g>
+  <text x="450" y="378" text-anchor="middle" fill="#F5F8FF" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600">Fotografía del taller e impresora 3D</text>
+  <text x="450" y="412" text-anchor="middle" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="16">Imagen temporal — Reemplazar por fotografía real del proceso de fabricación</text>
+</svg>

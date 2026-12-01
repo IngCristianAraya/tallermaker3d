@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F1F5F9"/>
+  <rect x="24" y="24" width="752" height="552" rx="16" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="8 8"/>
+  <g transform="translate(400 245)" stroke="#075BCE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="0,-54 48,-27 48,27 0,54 -48,27 -48,-27" fill="#075BCE" fill-opacity="0.08"/>
+    <polyline points="-48,-27 0,0 48,-27"/>
+    <line x1="0" y1="0" x2="0" y2="54"/>
+  </g>
+  <text x="400" y="346" text-anchor="middle" fill="#071B3D" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600">Pedidos especiales</text>
+  <text x="400" y="378" text-anchor="middle" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="15">Imagen temporal — Reemplazar por fotografía real</text>
+</svg>
